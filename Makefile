@@ -26,8 +26,8 @@ define Package/A-default-settings
   PKGARCH:=all
 endef
 
-define Build/Prepare
-	chmod -R +x ./files/usr/share target/*/{*,}/base-files/{etc/init.d,usr/bin} >/dev/null || true
+define Package/A-default-settings/description
+	LuCI noodlesOS files.
 endef
 
 define Build/Compile
