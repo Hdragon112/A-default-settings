@@ -22,7 +22,7 @@ define Package/A-default-settings
   SECTION:=luci
   CATEGORY:=LuCI
   TITLE:=LuCI support for Default Settings
-  DEPENDS:=+luci +luci-base +openssl-util +@LUCI_LANG_zh_Hans
+  DEPENDS:=+luci +openssl-util +@LUCI_LANG_zh_Hans
   PKGARCH:=all
 endef
 
